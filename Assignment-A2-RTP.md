@@ -7,9 +7,12 @@ Read data from MS Excel and download from [Chess Result](http://chess-results.co
 ![](https://github.com/niksyazlina/243238-STIW3054-A181-A2/blob/master/excel2.PNG)
 
 ### PDF
+![](https://github.com/niksyazlina/243238-STIW3054-A181-A2/blob/master/pdf1.PNG)
+### continue
+![](https://github.com/niksyazlina/243238-STIW3054-A181-A2/blob/master/pdf2.PNG)
 
 ### UML Diagram
-![](https://github.com/niksyazlina/243238-STIW3054-A181-A2/blob/master/UML%20Diagram.PNG)
+![](https://github.com/niksyazlina/243238-STIW3054-A181-A2/blob/master/uml%20a2.PNG)
 
 ### Youtube
 
